@@ -7,6 +7,7 @@ let velocityX=0,velocityY=0;
 let snakeBody = [];
 let score = 0;
 
+
 function generateFood(){
     foodX = Math.floor(Math.random()*25) + 1;
     foodY = Math.floor(Math.random()*25) + 1;
